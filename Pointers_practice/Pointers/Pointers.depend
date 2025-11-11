@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1762154698 source:d:\dsa\array\pinters_practice\pointers\main.cpp
+	<iostream>
+	<stdio.h>
+
+1762154602 source:d:\dsa\array\pinters_practice\pointers\pointer_arry.c
+	<stdio.h>
+
